@@ -1,0 +1,7 @@
+node_modules
+dist
+.astro
+.git-local
+design-port-ref.jpeg
+.DS_Store
+npm-debug.log*
