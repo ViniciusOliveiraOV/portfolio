@@ -1,5 +1,5 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://viniciusoliveira.dev"
+  site: "https://viniciusoliveiraov.dev"
 });
